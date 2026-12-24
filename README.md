@@ -42,5 +42,5 @@ ASIC Design and Verification Training – Maven Silicon
 
 ### Connect With Me
 
-- LinkedIn: [https://www.linkedin.com/in/suman-kumar-jena](https://www.linkedin.com/in/suman-kumar-jena-a4a609285
+- LinkedIn: https://www.linkedin.com/in/suman-kumar-jena-a4a609285
 - GitHub: https://github.com/suman-kumar-jena-dv
