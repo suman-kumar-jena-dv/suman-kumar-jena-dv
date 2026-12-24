@@ -18,7 +18,7 @@ I have hands-on training and project experience in functional verification using
 
 1. AXI4-to-APB4 Bridge Design and Verification
 2. APB GPIO Protocol Verification
-3. APB SPI Master design and Verification
+3. APB SPI Master Design and Verification
 4. Dual-Port RAM SoC Verification
 5. AXI3 Verification IP
 
@@ -34,5 +34,5 @@ ASIC Design and Verification Training – Maven Silicon
 
 ### Connect With Me
 
-- LinkedIn: https://linkedin.com/in/suman-kumar-jena
+- LinkedIn: https://www.linkedin.com/in/suman-kumar-jena
 - GitHub: https://github.com/suman-kumar-jena-dv
