@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Suman Kumar Jena
 
-<!--
-**suman-kumar-jena-dv/suman-kumar-jena-dv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Design Verification Engineer | RTL Design & IP Verification
 
-Here are some ideas to get you started:
+I am an Electronics and Communication Engineering graduate interested in ASIC Design Verification and RTL Design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have hands-on training and project experience in functional verification using Verilog, SystemVerilog, UVM and SystemVerilog Assertions.
+
+### Technical Skills
+
+- **HDL:** Verilog, SystemVerilog
+- **Verification:** UVM, SVA, Functional Coverage, Constrained Random Verification
+- **Protocols:** AXI, APB, SPI
+- **Simulation Tools:** Synopsys VCS, QuestaSim, Verdi
+- **Other Tools:** SpyGlass, Design Compiler
+
+### Featured Projects
+
+1. AXI4-to-APB4 Bridge Design and Verification
+2. APB GPIO Protocol Verification
+3. APB SPI Master design and Verification
+4. Dual-Port RAM SoC Verification
+5. AXI3 Verification IP
+
+### Education
+
+B.Tech – Electronics and Communication Engineering  
+Gandhi Institute for Technology (GIFT Autonomous), Bhubaneswar  
+2022–2026
+
+### Training
+
+ASIC Design and Verification Training – Maven Silicon
+
+### Connect With Me
+
+- LinkedIn: https://linkedin.com/in/suman-kumar-jena
+- GitHub: https://github.com/suman-kumar-jena-dv
