@@ -10,7 +10,7 @@ I have hands-on training and project experience in functional verification using
 
 - **HDL:** Verilog, SystemVerilog
 - **Verification:** UVM, SVA, Functional Coverage, Constrained Random Verification
-- **Protocols:** AXI, APB, SPI
+- **Protocols:** AXI, APB, SPI, GPIO
 - **Simulation Tools:** Synopsys VCS, QuestaSim, Verdi
 - **Other Tools:** SpyGlass, Design Compiler
 
